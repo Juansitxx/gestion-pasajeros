@@ -1,0 +1,36 @@
+### Crear pasajero
+POST http://localhost:8080/api/pasajeros
+Content-Type: application/json
+
+{
+  "cedula": "1234567890",
+  "nombre": "Carlos Pérez",
+  "ciudad": "Ibagué",
+  "telefono": "3157983383"
+}
+
+### Listar todos
+GET http://localhost:8080/api/pasajeros
+
+### Buscar por cédula
+GET http://localhost:8080/api/pasajeros/1234567890
+
+### Crear tiquete
+POST http://localhost:8080/api/tiquetes
+Content-Type: application/json
+
+{
+  "codigo": "T001",
+  "destino": "Bogotá",
+  "precio": 45000,
+  "vendido": false
+}
+
+### Listar tiquetes
+GET http://localhost:8080/api/tiquetes
+
+### Vender tiquete T001 al pasajero con id 1
+POST http://localhost:8080/api/tiquetes/T001/vender/1
+
+### Buscar por destino
+GET http://localhost:8080/api/tiquetes/destino/Bogotá
